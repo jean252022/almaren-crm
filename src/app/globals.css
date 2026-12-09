@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --almaren-sidebar: #1B2A4A;
+  --almaren-primary: #2563EB;
+  --almaren-bg: #F4F6F9;
+}
+
+body {
+  background-color: var(--almaren-bg);
+  color: #1E293B;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
