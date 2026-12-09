@@ -1,0 +1,21 @@
+# Dependencias y compilación
+node_modules/
+.next/
+.open-next/
+.wrangler/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Variables de entorno locales
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Logs
+npm-debug.log*
+*.log
